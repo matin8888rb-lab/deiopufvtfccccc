@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111b2b">
+<title>تاج و تخت | پادشاهی آرمانیا</title>
+<style>
+:root{--bg:#0b1220;--panel:#131f31;--panel2:#1a2940;--line:#2b3c55;--gold:#e4bd70;--gold2:#f4d99e;--text:#f4f0e7;--muted:#a8b4c5;--green:#82c7a0;--red:#e58c82;--blue:#8eb8e8;--radius:18px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#263c59 0,#111d30 40%,var(--bg) 78%);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;min-height:100vh}
+button{font:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.shell{max-width:1120px;margin:auto;padding:20px 16px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}.brand{display:flex;align-items:center;gap:12px}.crest{width:54px;height:60px;display:grid;place-items:center;background:linear-gradient(145deg,#f1d89c,#a97837);color:#182234;clip-path:polygon(8% 0,92% 0,88% 72%,50% 100%,12% 72%);font-size:27px;filter:drop-shadow(0 6px 12px #0006)}h1{font-size:22px;margin:0 0 5px;color:var(--gold2)}.subtitle{font-size:12px;color:var(--muted)}.datebox{border:1px solid var(--line);background:#101b2caa;padding:10px 14px;border-radius:14px;text-align:center;min-width:115px}.datebox strong{display:block;color:var(--gold2);font-size:14px}.datebox span{font-size:11px;color:var(--muted)}
+.hero{border:1px solid #6b593b;background:linear-gradient(110deg,#17263aee,#253954dd),radial-gradient(circle at 75% 20%,#a87d45,transparent 36%);border-radius:24px;padding:20px;position:relative;overflow:hidden;box-shadow:0 18px 48px #0003}.hero:after{content:"♜";position:absolute;left:26px;bottom:-38px;font-size:150px;color:#e5c27b12;transform:rotate(-9deg)}.hero small{color:var(--gold);letter-spacing:1px}.hero h2{margin:8px 0;font-size:24px}.hero p{color:#d0d7e1;line-height:1.9;margin:0;max-width:670px;font-size:13px}.hero-foot{display:flex;gap:8px;align-items:center;margin-top:16px;flex-wrap:wrap}.pill{border:1px solid #ffffff20;background:#ffffff0b;color:#e6dfd0;border-radius:999px;padding:7px 11px;font-size:11px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:15px 0}.stat{background:linear-gradient(160deg,#1a2a40,#111c2c);border:1px solid var(--line);border-radius:15px;padding:13px;min-width:0}.stat .label{font-size:11px;color:var(--muted)}.stat .value{font-size:21px;font-weight:bold;margin:8px 0 5px;color:var(--gold2);white-space:nowrap}.stat .hint{font-size:10px;color:#8292a8}
+.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,.85fr);gap:14px}.panel{background:linear-gradient(155deg,#17263a,#111b2a);border:1px solid var(--line);border-radius:var(--radius);padding:17px;min-width:0}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.panel h3{margin:0;font-size:16px}.eyebrow{font-size:10px;color:var(--gold);letter-spacing:.6px}.tabs{display:flex;gap:7px;overflow:auto;padding-bottom:5px;margin-bottom:12px;scrollbar-width:thin}.tab{border:1px solid var(--line);background:#0d1726;color:var(--muted);padding:10px 13px;border-radius:12px;white-space:nowrap;font-size:12px}.tab.active{background:linear-gradient(135deg,#d9b36b,#9d713b);color:#1b2636;border-color:#e8c982;font-weight:bold}
+.content{min-height:335px}.section-title{font-size:13px;color:var(--gold2);margin:3px 0 12px}.intro{font-size:12px;color:var(--muted);line-height:1.8;margin:0 0 14px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.action{background:#0e1929;border:1px solid #2b3c55;border-radius:15px;padding:13px;display:flex;flex-direction:column;gap:8px}.action .icon{font-size:23px}.action strong{font-size:13px}.action p{font-size:11px;line-height:1.7;color:var(--muted);margin:0;flex:1}.cost{font-size:10px;color:var(--gold)}.btn{border:0;border-radius:11px;padding:10px 12px;background:linear-gradient(135deg,#e6c47f,#b78645);color:#1b2636;font-weight:bold;font-size:12px}.btn:disabled{opacity:.38;cursor:not-allowed}.btn.secondary{background:#24354b;border:1px solid #3b506b;color:#e5eaf0}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.realm-map{width:100%;height:auto;display:block;background:linear-gradient(145deg,#192c3b,#203b43);border:1px solid #3d5a58;border-radius:15px}.province-list{display:grid;gap:8px;margin-top:12px}.province{display:flex;justify-content:space-between;align-items:center;background:#0e1929;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12px}.province span:last-child{color:var(--green);font-size:11px}.event{border:1px solid #715b38;background:linear-gradient(130deg,#2c2a25,#1a2636);padding:14px;border-radius:15px;margin-bottom:12px}.event strong{color:var(--gold2);font-size:13px}.event p{font-size:12px;line-height:1.8;color:#d4d8df;margin:8px 0 0}.log{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid #26364a;font-size:11px;line-height:1.7;color:#c4cedb}.log:last-child{border:0}.log b{color:var(--gold);white-space:nowrap}.side-stack{display:grid;gap:14px;align-content:start}.meter{height:7px;background:#29384b;border-radius:9px;overflow:hidden;margin-top:7px}.meter i{height:100%;display:block;background:linear-gradient(90deg,#78b894,#d7c27f);border-radius:9px}.neighbor{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 0;border-bottom:1px solid #29384b;font-size:12px}.neighbor:last-child{border:0}.neighbor small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f0d18e;color:#172235;border-radius:12px;padding:12px 17px;font-size:12px;font-weight:bold;box-shadow:0 10px 35px #0008;transition:.25s;z-index:5;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.footer{display:flex;justify-content:space-between;gap:10px;align-items:center;color:#728198;font-size:10px;margin-top:16px;flex-wrap:wrap}.empty{text-align:center;padding:35px 10px;color:var(--muted);font-size:13px;line-height:2}
+@media(max-width:760px){.shell{padding:14px 12px 35px}.top{align-items:flex-start}.crest{width:45px;height:51px}.brand h1{font-size:19px}.datebox{min-width:95px;padding:8px}.hero{padding:17px}.hero h2{font-size:20px}.stats{grid-template-columns:repeat(2,1fr)}.stat:last-child{grid-column:span 2}.stat .value{font-size:19px}.layout{grid-template-columns:1fr}.content{min-height:280px}.cards{grid-template-columns:1fr 1fr}.panel{padding:14px}}
+@media(max-width:390px){.cards{grid-template-columns:1fr}.hero h2{font-size:18px}.stat{padding:11px}.stat .value{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top">
+ <div class="brand"><div class="crest">♛</div><div><h1>تاج و تخت</h1><div class="subtitle">شبیه‌ساز پادشاهی آرمانیا</div></div></div>
+ <div class="datebox"><strong id="year">سال ۱۴۲۰</strong><span id="season">بهار • دور اول</span></div>
+</header>
+<section class="hero">
+ <small>فرمانروایی با خرد، نه با شتاب</small>
+ <h2>به تالار پادشاهی خوش آمدی، اعلی‌حضرت</h2>
+ <p>آرمانیا سرزمینی بازرگانی و حاصلخیز است. مردم از تو امنیت، نان و آینده‌ای روشن می‌خواهند. وزیرانت آماده‌اند؛ هر نوبت یک فصل می‌گذرد و تصمیم‌هایت سرنوشت کشور را می‌سازند.</p>
+ <div class="hero-foot"><span class="pill">🏰 پایتخت: آذرشهر</span><span class="pill">👥 جمعیت: <b id="population">۸۵٬۰۰۰</b></span><span class="pill">📜 شورای سلطنتی فعال</span></div>
+</section>
+<section class="stats" aria-label="وضعیت کشور">
+ <div class="stat"><div class="label">خزانه سلطنتی</div><div class="value" id="gold">۱۲٬۰۰۰</div><div class="hint">سکه طلا</div></div>
+ <div class="stat"><div class="label">ذخیره آذوقه</div><div class="value" id="food">۷۵٪</div><div class="hint">وضعیت انبارهای غله</div></div>
+ <div class="stat"><div class="label">رضایت مردم</div><div class="value" id="trust">۶۵٪</div><div class="hint">اعتماد عمومی</div></div>
+ <div class="stat"><div class="label">ثبات کشور</div><div class="value" id="stability">۷۰٪</div><div class="hint">آرامش شهرها</div></div>
+ <div class="stat"><div class="label">دانش و آموزش</div><div class="value" id="knowledge">۲۸٪</div><div class="hint">توان علمی کشور</div></div>
+</section>
+<div class="layout">
+ <main class="panel">
+  <div class="panel-head"><div><div class="eyebrow">اتاق فرمان</div><h3 id="viewTitle">گزارش پادشاهی</h3></div><button class="btn secondary" id="nextTurn">گذر فصل بعدی ⟵</button></div>
+  <nav class="tabs" aria-label="بخش‌های بازی">
+   <button class="tab active" data-tab="overview">گزارش کشور</button>
+   <button class="tab" data-tab="orders">فرمان‌ها</button>
+   <button class="tab" data-tab="city">آبادانی</button>
+   <button class="tab" data-tab="diplomacy">دیپلماسی</button>
+   <button class="tab" data-tab="chronicle">سالنامه</button>
+  </nav>
+  <div class="content" id="content"></div>
+ </main>
+ <aside class="side-stack">
+  <section class="panel"><div class="panel-head"><h3>🗺️ سرزمین آرمانیا</h3><span class="eyebrow">نقشه قلمرو</span></div>
+   <svg class="realm-map" viewBox="0 0 340 210" role="img" aria-label="نقشه تزئینی سرزمین آرمانیا">
+    <defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d2c28a" opacity=".22"/></pattern></defs>
+    <path d="M25 42 L73 20 118 32 150 17 194 35 237 25 282 52 315 91 292 130 307 169 263 190 218 177 181 197 141 180 104 193 66 164 30 151 42 110 17 82Z" fill="#536f5e" stroke="#bca56e" stroke-width="2"/>
+    <path d="M25 42 L73 20 118 32 150 17 194 35 237 25 282 52 315 91 292 130 307 169 263 190 218 177 181 197 141 180 104 193 66 164 30 151 42 110 17 82Z" fill="url(#dots)"/>
+    <path d="M18 127 Q80 100 120 125 T218 118 T322 138" stroke="#82b8c2" stroke-width="7" fill="none" opacity=".7"/>
+    <path d="M18 127 Q80 100 120 125 T218 118 T322 138" stroke="#c3e1dc" stroke-width="1.5" fill="none" opacity=".8"/>
+    <path d="M90 45 L123 87 164 92 208 68 257 87 269 146 222 169 174 148 127 160 79 128Z" fill="none" stroke="#d7c18b" stroke-dasharray="4 4" opacity=".55"/>
+    <circle cx="169" cy="111" r="7" fill="#f2d18a" stroke="#fff1c9" stroke-width="2"/><text x="169" y="98" text-anchor="middle" fill="#fff0c7" font-size="10">آذرشهر</text>
+    <circle cx="89" cy="70" r="4" fill="#e6d39e"/><text x="89" y="60" text-anchor="middle" fill="#e8e2cf" font-size="9">سبزدشت</text>
+    <circle cx="255" cy="151" r="4" fill="#e6d39e"/><text x="255" y="140" text-anchor="middle" fill="#e8e2cf" font-size="9">بندر ماهور</text>
+   </svg>
+   <div class="province-list"><div class="province"><span>🌾 سبزدشت</span><span>کشاورزی</span></div><div class="province"><span>🏛️ آذرشهر</span><span>پایتخت</span></div><div class="province"><span>⚓ بندر ماهور</span><span>بازرگانی</span></div></div>
+  </section>
+  <section class="panel"><div class="panel-head"><h3>📯 شورای سلطنتی</h3><span class="eyebrow">گزارش وزیران</span></div><div id="council"></div></section>
+  <section class="panel"><div class="panel-head"><h3>💾 بازی</h3></div><div class="row"><button class="btn secondary" id="save">ذخیره بازی</button><button class="btn ghost" id="reset">شروع دوباره</button></div><p class="intro" style="margin:10px 0 0">پیشرفت روی همین دستگاه ذخیره می‌شود.</p></section>
+ </aside>
+</div>
+<footer class="footer"><span>تاج و تخت • نسخه آزمایشی ۰.۱</span><span>ساخته‌شده برای بازی آفلاین در مرورگر</span></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+"use strict";
+const initial={year:1420,season:0,turn:1,gold:12000,food:75,trust:65,stability:70,knowledge:28,population:85000,farm:1,market:1,school:0,roads:0,relations:{mehr:55,navid:42,baran:68},logs:[{t:"آغاز پادشاهی",m:"مراسم تاج‌گذاری در آذرشهر برگزار شد. شورای سلطنتی سوگند وفاداری یاد کرد."}],event:null};
+let s=load();
+const seasons=["بهار","تابستان","پاییز","زمستان"];
+const fmt=n=>Math.round(n).toLocaleString("fa-IR");
+const clamp=n=>Math.max(0,Math.min(100,n));
+const $=id=>document.getElementById(id);
+function load(){try{const x=JSON.parse(localStorage.getItem("tajotakht-save"));return x&&x.relations?x:structuredClone(initial)}catch(e){return JSON.parse(JSON.stringify(initial))}}
+function persist(){try{localStorage.setItem("tajotakht-save",JSON.stringify(s))}catch(e){}}
+function log(title,msg){s.logs.unshift({t:title,m:msg});s.logs=s.logs.slice(0,18)}
+function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2300)}
+function renderStats(){
+ $("year").textContent="سال "+fmt(s.year);$("season").textContent=seasons[s.season]+" • دور "+fmt(s.turn);
+ $("gold").textContent=fmt(s.gold);$("food").textContent=fmt(s.food)+"٪";$("trust").textContent=fmt(s.trust)+"٪";$("stability").textContent=fmt(s.stability)+"٪";$("knowledge").textContent=fmt(s.knowledge)+"٪";$("population").textContent=fmt(s.population);
+ $("council").innerHTML=[
+ ["وزیر دارایی","خزانه "+fmt(s.gold)+" سکه",s.gold>3500],
+ ["وزیر کشاورزی","ذخیره غله "+fmt(s.food)+"٪",s.food>35],
+ ["رئیس شهرها","ثبات "+fmt(s.stability)+"٪",s.stability>40]
+ ].map(x=>'<div class="neighbor"><div><b>'+x[0]+'</b><small>'+x[1]+'</small></div><span style="color:'+(x[2]?'var(--green)':'var(--red)')+'">'+(x[2]?'● پایدار':'● نیازمند توجه')+'</span></div>').join("");
+}
+const actions={
+ orders:[
+ {icon:"🌾",name:"پشتیبانی از کشاورزان",desc:"بذر و ابزار در اختیار روستاها قرار بده تا محصول فصل‌های آینده بیشتر شود.",cost:2400,run:()=>{s.farm++;s.food=clamp(s.food+9);s.trust=clamp(s.trust+3);}},
+ {icon:"🧾",name:"کاهش مالیات",desc:"فشار مالیاتی را کمتر کن. محبوبیت بالا می‌رود اما درآمد فصلی کاهش می‌یابد.",cost:0,run:()=>{s.trust=clamp(s.trust+9);s.stability=clamp(s.stability+2);s.gold-=900;}},
+ {icon:"📚",name:"بورسیه دانش‌آموزان",desc:"برای خانواده‌ها کمک‌هزینه آموزشی در نظر بگیر و آینده علمی کشور را تقویت کن.",cost:2100,run:()=>{s.knowledge=clamp(s.knowledge+8);s.trust=clamp(s.trust+4);}},
+ {icon:"🤝",name:"گفت‌وگوی عمومی",desc:"نمایندگان شهرها را به کاخ دعوت کن و به خواسته‌هایشان گوش بده.",cost:700,run:()=>{s.trust=clamp(s.trust+6);s.stability=clamp(s.stability+5);}},
+ {icon:"🌳",name:"طرح پاکیزگی شهر",desc:"آب‌انبارها و میدان‌های عمومی را پاکسازی و فضای سبز ایجاد کن.",cost:1500,run:()=>{s.stability=clamp(s.stability+5);s.trust=clamp(s.trust+3);s.population+=800;}}
+ ],
+ city:[
+ {icon:"🌾",name:"گسترش زمین‌های کشاورزی",desc:"زمین‌های بیشتری زیر کشت برود؛ درآمد و آذوقه فصلی افزایش پیدا می‌کند.",cost:3800,run:()=>{s.farm++;s.food=clamp(s.food+5);}},
+ {icon:"🏪",name:"بازار بزرگ آذرشهر",desc:"بازار تازه‌ای بساز تا بازرگانان بیشتری به پایتخت بیایند.",cost:4200,run:()=>{s.market++;s.trust=clamp(s.trust+2);}},
+ {icon:"🏫",name:"ساخت مدرسه",desc:"دسترسی کودکان به آموزش بهتر می‌شود و دانش کشور رشد می‌کند.",cost:3300,run:()=>{s.school++;s.knowledge=clamp(s.knowledge+5);}},
+ {icon:"🛤️",name:"راه‌های سنگ‌فرش",desc:"رفت‌وآمد میان شهرها آسان‌تر و تجارت داخلی پویاتر می‌شود.",cost:3000,run:()=>{s.roads++;s.stability=clamp(s.stability+2);}},
+ {icon:"🚰",name:"آب‌انبار و قنات",desc:"ذخیره آب شهرها را افزایش بده تا در فصل خشک آسیب کمتری ببینند.",cost:2600,run:()=>{s.food=clamp(s.food+8);s.stability=clamp(s.stability+2);}}
+ ]};
+function actionCard(a){const disabled=s.gold<a.cost;return '<article class="action"><div class="icon">'+a.icon+'</div><strong>'+a.name+'</strong><p>'+a.desc+'</p><div class="cost">'+(a.cost?('هزینه: '+fmt(a.cost)+' سکه'):'هزینه: ۹۰۰ سکه از درآمد آینده')+'</div><button class="btn" data-action="'+a.name+'" '+(disabled?'disabled':'')+'>صدور فرمان</button></article>'}
+function showOverview(){return '<div class="event"><strong>📜 خبر امروز از پایتخت</strong><p>'+(s.event||"هوای بهاری در آذرشهر دلپذیر است. بازارها بازند و مردم منتظر برنامه‌های تازه حکومت هستند.")+'</p></div><h4 class="section-title">وضعیت کلی کشور</h4><p class="intro">سه منطقه اصلی کشور در آرامش‌اند. از بخش‌های دیگر برای اداره اقتصاد، آبادانی و روابط با همسایگان استفاده کن. هر بار که فصل را جلو می‌بری، درآمد و هزینه‌های کشور محاسبه می‌شود.</p><div class="cards"><article class="action"><div class="icon">🌾</div><strong>کشاورزی</strong><p>سطح توسعه: '+fmt(s.farm)+' • محصول بیشتر در هر فصل</p></article><article class="action"><div class="icon">🏪</div><strong>بازرگانی</strong><p>بازارهای فعال: '+fmt(s.market)+' • درآمد تجاری فصلی</p></article><article class="action"><div class="icon">🎓</div><strong>آموزش</strong><p>مدارس ساخته‌شده: '+fmt(s.school)+' • رشد دانش</p></article><article class="action"><div class="icon">🛤️</div><strong>زیرساخت</strong><p>راه‌های توسعه‌یافته: '+fmt(s.roads)+' • ارتباط بهتر شهرها</p></article></div>'}
+function showDiplomacy(){const names={mehr:"پادشاهی مهرگان",navid:"جمهوری نوید",baran:"اتحادیه باران"};return '<h4 class="section-title">فرستادگان سرزمین‌های همسایه</h4><p class="intro">روابط خوب می‌تواند راه تجارت، تبادل دانش و پیمان‌های دوستانه را باز کند. برای هر گفت‌وگو ۶۰۰ سکه هزینه می‌شود.</p>'+Object.keys(names).map(k=>'<div class="action" style="margin-bottom:9px"><div class="row"><strong>🏳️ '+names[k]+'</strong><b style="color:var(--gold)">'+fmt(s.relations[k])+'٪</b></div><div class="meter"><i style="width:'+s.relations[k]+'%"></i></div><p>'+(s.relations[k]>70?"رابطه دوستانه و قابل اعتماد":s.relations[k]>45?"رابطه محتاطانه و قابل بهبود":"نیازمند گفت‌وگوی بیشتر")+'</p><button class="btn secondary" data-diplomacy="'+k+'" '+(s.gold<600?'disabled':'')+'>ارسال سفیر و هدیه</button></div>').join("")}
+function showChronicle(){return '<h4 class="section-title">سالنامه سلطنتی</h4><p class="intro">رویدادها و فرمان‌های ثبت‌شده در دوران حکومت تو.</p>'+s.logs.map(x=>'<div class="log"><b>'+x.t+'</b><span>'+x.m+'</span></div>').join("")}
+function render(tab){document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));const titles={overview:"گزارش پادشاهی",orders:"فرمان‌های سلطنتی",city:"آبادانی و سازندگی",diplomacy:"روابط با همسایگان",chronicle:"سالنامه پادشاهی"};$("viewTitle").textContent=titles[tab];let html=tab==="overview"?showOverview():tab==="orders"?'<h4 class="section-title">فرمان‌هایی برای بهبود زندگی مردم</h4><p class="intro">برای صدور هر فرمان، هزینه از خزانه کم می‌شود. پیامد تصمیم‌ها در وضعیت کشور دیده خواهد شد.</p><div class="cards">'+actions.orders.map(actionCard).join("")+'</div>':tab==="city"?'<h4 class="section-title">پروژه‌های عمرانی</h4><p class="intro">برای ساختن کشوری آباد، منابع را با برنامه خرج کن. پروژه‌ها اثر دائمی دارند.</p><div class="cards">'+actions.city.map(actionCard).join("")+'</div>':tab==="diplomacy"?showDiplomacy():showChronicle();$("content").innerHTML=html;renderStats()}
+function doAction(name){const a=[...actions.orders,...actions.city].find(x=>x.name===name);if(!a||s.gold<a.cost)return;s.gold-=a.cost;a.run();log("فرمان سلطنتی",name+" اجرا شد. آثار آن در وضعیت کشور ثبت شد.");persist();render(document.querySelector(".tab.active").dataset.tab);toast("فرمان اجرا شد: "+name)}
+function diplomacy(k){if(s.gold<600)return;s.gold-=600;s.relations[k]=clamp(s.relations[k]+(8+Math.floor(Math.random()*5)));s.trust=clamp(s.trust+1);const n={mehr:"مهرگان",navid:"نوید",baran:"باران"}[k];log("دیدار دیپلماتیک","سفیر آرمانیا با نمایندگان "+n+" دیدار کرد و روابط بهتر شد.");persist();render("diplomacy");toast("روابط با "+n+" بهتر شد.")}
+function nextTurn(){s.season++;s.turn++;if(s.season===4){s.season=0;s.year++}
+ const income=850+s.market*360+s.roads*100+s.farm*120;const upkeep=550+s.school*90+s.farm*70;
+ s.gold+=income-upkeep;
+ const harvest=Math.max(2,s.farm*2+(s.season===2?5:0));s.food=clamp(s.food+harvest-5);
+ if(s.food<25){s.trust=clamp(s.trust-7);s.stability=clamp(s.stability-5);s.population=Math.max(1000,s.population-450);s.event="ذخایر آذوقه کاهش یافته است. وزیر کشاورزی هشدار می‌دهد که باید تولید و انبار غله را تقویت کنی."}
+ else {s.population+=Math.round(100+s.trust*2);s.trust=clamp(s.trust+(s.food>55?1:0));s.stability=clamp(s.stability+(s.trust>60?1:0));}
+ if(s.school>0)s.knowledge=clamp(s.knowledge+s.school);
+ const events=[
+ ["بازرگانان تازه","گروهی از بازرگانان به بندر ماهور رسیده‌اند. رونق تجارت به خزانه کمک کرد.",850],
+ ["جشن برداشت محصول","برداشت امسال خوب بود و مردم در روستاها جشن گرفته‌اند.",0],
+ ["کاروان دانشمندان","چند دانشمند از سرزمین همسایه برای تبادل دانش وارد پایتخت شدند.",0],
+ ["باران بهاری","بارندگی مناسب به مزارع کمک کرد و ذخایر غذایی افزایش یافت.",0],
+ ["بازار پررونق","بازارهای آذرشهر شلوغ‌تر از همیشه‌اند و درآمدی اضافه به دست آمد.",600]
+ ];
+ if(Math.random()<.58){const e=events[Math.floor(Math.random()*events.length)];s.event=e[1];s.gold+=e[2];if(e[0]==="باران بهاری")s.food=clamp(s.food+7);if(e[0]==="کاروان دانشمندان")s.knowledge=clamp(s.knowledge+3);log(e[0],e[1])}else{s.event="فصل تازه‌ای آغاز شده است. درآمدها و هزینه‌های کشور محاسبه شدند؛ وزیران منتظر فرمان بعدی تو هستند.";log("گزارش فصلی","درآمد "+fmt(income)+" سکه و هزینه اداره "+fmt(upkeep)+" سکه بود.")}
+ if(s.gold<0){s.gold=0;s.stability=clamp(s.stability-4);s.event+=" خزانه با کسری روبه‌رو شده است."}
+ persist();render(document.querySelector(".tab.active").dataset.tab);toast("فصل جدید آغاز شد؛ گزارش وزیر دارایی آماده است.")}
+$("content").addEventListener("click",e=>{const a=e.target.closest("[data-action]");if(a)doAction(a.dataset.action);const d=e.target.closest("[data-diplomacy]");if(d)diplomacy(d.dataset.diplomacy)});
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>render(b.dataset.tab)));
+$("nextTurn").addEventListener("click",nextTurn);
+$("save").addEventListener("click",()=>{persist();toast("بازی با موفقیت ذخیره شد.")});
+$("reset").addEventListener("click",()=>{if(confirm("همه پیشرفت این بازی پاک شود و از آغاز پادشاهی شروع کنی؟")){s=JSON.parse(JSON.stringify(initial));persist();render("overview");toast("پادشاهی تازه آغاز شد.")}});
+render("overview");
+})();
+</script>
+</body>
+</html>
