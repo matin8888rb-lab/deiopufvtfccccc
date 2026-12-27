@@ -68,8 +68,8 @@ private class RoadRenderer:GLSurfaceView.Renderer{
  GLES20.glClear(GLES20.GL_COLOR_BUFFER_BIT or GLES20.GL_DEPTH_BUFFER_BIT)
  Matrix.setLookAtM(view,0,steer*.25f,if(cam==0)5.2f else 9.5f,if(cam==0)9f else 15f,0f,1f,-9f,0f,1f,0f);Matrix.multiplyMM(vp,0,projection,0,view,0)
  v.clear()
- for(s in -24..150 step 6){val z=-s.toFloat();val h=.12f+sin((dist+s)*.02f).toFloat()*.45f;val c=center(s.toFloat());val n=center(s+6f)
- quad(-55f,h,z,55f,h,z,0xff69845e.toInt());quad(c-3.6f,.13f,z,n+3.6f,.13f,z-6f,0xff343a3d.toInt())
+ for(s in -24..150 step 6){val z=-s.toFloat();val h=.12f+sin((dist+s)*.02f).toFloat()*.45f;val h2=.12f+sin((dist+s+6f)*.02f).toFloat()*.45f;val c=center(s.toFloat());val n=center(s+6f)
+ quad(-55f,h,z,55f,h2,z-6f,0xff69845e.toInt());quad(c-3.6f,.13f,z,n+3.6f,.13f,z-6f,0xff343a3d.toInt())
  quad(c-3.8f,.14f,z,n-3.55f,.14f,z-6f,0xffe7e0c9.toInt());quad(c+3.55f,.14f,z,n+3.8f,.14f,z-6f,0xffe7e0c9.toInt())
  if(s%12==0)quad(c-.09f,.15f,z,n+.09f,.15f,z-5f,0xffffd36a.toInt())}
  for(s in -12..145 step 13){val c=center(s.toFloat());tree(c-8.5f,-s.toFloat(),.85f);tree(c+9f,-s.toFloat()-3f,.9f)
