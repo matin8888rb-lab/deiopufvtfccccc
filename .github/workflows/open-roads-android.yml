@@ -1,0 +1,32 @@
+name: Build Open Roads APK
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'games/open-roads/android/**'
+      - '.github/workflows/open-roads-android.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Build debug APK
+        working-directory: games/open-roads/android
+        run: gradle assembleDebug
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Open-Roads-APK
+          path: games/open-roads/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
